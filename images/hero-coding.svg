@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1)"/>
+  <rect x="140" y="90" width="520" height="270" rx="20" fill="#1e293b" stroke="#6366f1" stroke-width="3"/>
+  <circle cx="175" cy="122" r="7" fill="#f43f5e"/>
+  <circle cx="200" cy="122" r="7" fill="#f59e0b"/>
+  <circle cx="225" cy="122" r="7" fill="#10b981"/>
+  <text x="190" y="200" fill="#818cf8" font-family="monospace" font-size="28" font-weight="bold">&lt;future.dev's /&gt;</text>
+  <text x="190" y="245" fill="#cbd5e1" font-family="monospace" font-size="20">const school = "Phygital";</text>
+  <text x="190" y="280" fill="#34d399" font-family="monospace" font-size="20">learn("AI + IT + English");</text>
+  <text x="400" y="405" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="22" font-weight="bold">Interaktiv dasturlash va mentorlik sinfi</text>
+</svg>
